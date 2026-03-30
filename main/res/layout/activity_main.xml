@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/img"
+    tools:context=".MainActivity">
+
+    <EditText
+        android:id="@+id/editTextTimeOfDay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="212dp"
+        android:layout_marginBottom="74dp"
+        android:ems="10"
+        android:fontFamily="sans-serif-medium"
+        android:inputType="text"
+        android:text="Name"
+        android:textColor="#F6F2F6F2"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toTopOf="@+id/buttonGetSuggestion"
+        app:layout_constraintEnd_toEndOf="@+id/textViewSuggestions"
+        app:layout_constraintHorizontal_bias="0.544"
+        app:layout_constraintStart_toStartOf="@+id/textViewSuggestions"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/buttonGetSuggestion"
+        android:layout_width="146dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="60dp"
+        android:layout_marginBottom="46dp"
+        android:backgroundTint="#040305"
+        android:fontFamily="sans-serif-black"
+        android:text="SUBMIT."
+        android:textColor="#F6EDED"
+        app:layout_constraintBottom_toTopOf="@+id/textViewSuggestions"
+        app:layout_constraintStart_toStartOf="@+id/textViewSuggestions"
+        app:layout_constraintTop_toBottomOf="@+id/editTextTimeOfDay" />
+
+    <TextView
+        android:id="@+id/textViewSuggestions"
+        android:layout_width="323dp"
+        android:layout_height="81dp"
+        android:layout_marginStart="44dp"
+        android:layout_marginBottom="59dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="DISPLAY"
+        android:textColor="#F3F8F4"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toTopOf="@+id/buttonReset"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/buttonGetSuggestion" />
+
+    <Button
+        android:id="@+id/buttonReset"
+        android:layout_width="137dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="68dp"
+        android:layout_marginBottom="140dp"
+        android:backgroundTint="#0F0404"
+        android:fontFamily="sans-serif-black"
+        android:text="RESET."
+        android:textColor="#F0E1E1"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/textViewSuggestions"
+        app:layout_constraintTop_toBottomOf="@+id/textViewSuggestions" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
